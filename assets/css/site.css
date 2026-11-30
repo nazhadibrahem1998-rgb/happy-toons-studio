@@ -351,3 +351,8 @@ a.card:hover{transform:none;border-color:#94a3b8;box-shadow:0 10px 30px rgba(15,
 .tt-home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:6px}
 .tt-card-icon{width:52px;height:52px;border-radius:12px;display:block;margin-bottom:12px}
 @media(max-width:900px){.tt-shots{grid-template-columns:repeat(2,1fr)}.tt-home{padding:22px}}
+/* Discreet link to Tube Roadmap, kept out of the main menu so the existing links still fit. */
+.service-linkbar{background:#1e293b;color:#e2e8f0;border-bottom:1px solid rgba(255,255,255,.08)}
+.service-linkbar .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;padding-top:9px;padding-bottom:9px;font-size:.92rem}
+.service-linkbar a{color:#f2a33a;font-weight:650;text-decoration:none;white-space:nowrap}
+.service-linkbar a:hover{color:#f7b85f;text-decoration:underline}
